@@ -1,0 +1,2 @@
+# Telegram Username Finder
+Upload bot.py and requirements.txt to a GitHub repository. On Render create a Free Web Service, Python runtime. Build: pip install -r requirements.txt. Start: python bot.py. Set BOT_TOKEN and ADMIN_ID in Environment. Render provides PORT and RENDER_EXTERNAL_URL. Leave health check path unset. Never commit your token. Only the admin can use the bot in private chat. Arbitrary user IDs may not be accessible. Free services can sleep. Live deployment has not been tested.
